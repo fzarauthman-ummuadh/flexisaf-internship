@@ -39,11 +39,8 @@ class Book {
         addBook(book1);
 
         System.out.println();
-
         book1.displayBook();
-
         System.out.println();
-
         removeBook(book1);
     }
 }
